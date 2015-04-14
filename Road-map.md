@@ -7,6 +7,8 @@
 
 1. rename initModules and addModule ot registerModules and registerModule.
 
+1. refactor ModuleFactory and set the cache in a service out of the class.
+
 ## Minor
 
 1. Proccessing class:
