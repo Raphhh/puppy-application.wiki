@@ -24,9 +24,9 @@ Set default value for the binding of a route
 Give a name to a route. Must be unique by route. Then this interface should change of name in a Major release => IRouteSetter.
 
 1. RouteResolver / UrlGenerator:
-New function that gives a uri from a route name and optionnal binding values. + encodeUrl?
+New class/function that gives an uri from a route name and optionnal binding values. + encodeUrl?
 
-1. AppConttroller::to($routeName, array $flashes = [], array $headers = []):
+1. AppController::to($routeName, array $flashes = [], array $headers = []):
 Redirect to a specific route.
 
 1. FileResponse class:
