@@ -21,7 +21,7 @@ See doc in README for error handling
 Set default value for the binding of a route
 
 1. IRoutePatternSetter::as($name):
-Give a name to a route. Must be unique by route.
+Give a name to a route. Must be unique by route. Then this interface should change of name in a Major release => IRouteSetter.
 
 1. RouteResolver / UrlGenerator:
 New function that gives a uri from a route name and optionnal binding values. + encodeUrl?
@@ -35,4 +35,4 @@ New class for returning a file in donwloading. __construt($fileContent, $fileNam
 1. Services builder:
 to deleguate the service creation currently in Application.
 
-1. Catch the warning of RouteFinder
+1. Catch the warning of RouteFinder.
