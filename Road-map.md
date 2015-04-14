@@ -20,12 +20,12 @@ Set default value for the binding of a route
 Give a name to a route. Must be unique by route.
 
 1. Route resolver:
-New function that give a uril from a route name and optionnal binding values.
+New function that gives a uri from a route name and optionnal binding values.
 
 1. AppConttroller::to($routeName, array $args = []):
 Redirect to a specific route.
 
 1. FileResponse class:
-New class for return a file in donwloading. __construt($fileContent, $fileName, $mime)
+New class for returning a file in donwloading. __construt($fileContent, $fileName, $mime)
 
 
