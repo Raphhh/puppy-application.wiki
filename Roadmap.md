@@ -1,4 +1,4 @@
-# Road map for future features
+# Roadmap for future features
 
 
 ## Major
