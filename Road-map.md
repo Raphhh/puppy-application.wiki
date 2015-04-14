@@ -5,6 +5,8 @@
 
 1. Change the signature of IRoutePatternSetter::binding($alias, $pattern, $defaultValue = null, $delimiter = ':')
 
+1. rename initModules and addModule ot registerModules and registerModule.
+
 ## Minor
 
 1. Proccessing class:
