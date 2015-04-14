@@ -7,25 +7,25 @@
 
 ## Minor
 
-1. Proccessing class
+1. Proccessing class:
 See doc in README for pre and post process
 
-1. Error handler
+1. Error handler:
 See doc in README for error handling
 
-1. IRoutePatternSetter::default($alias, $defaultValue)
+1. IRoutePatternSetter::default($alias, $defaultValue):
 Set default value for the binding of a route
 
-1. IRoutePatternSetter::as($name)
+1. IRoutePatternSetter::as($name):
 Give a name to a route. Must be unique by route.
 
-1. Route resolveur. 
+1. Route resolver:
 New function that give a uril from a route name and optionnal binding values.
 
-1. AppConttroller::to($routeName, array $args = [])
+1. AppConttroller::to($routeName, array $args = []):
 Redirect to a specific route.
 
-1. FileResponse class
+1. FileResponse class:
 New class for return a file in donwloading. __construt($fileContent, $fileName, $mime)
 
 
