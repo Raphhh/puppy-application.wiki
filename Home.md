@@ -1,0 +1,31 @@
+# Road map for future features
+
+
+## Major
+
+1. Change the signature of IRoutePatternSetter::binding($alias, $pattern, $defaultValue = null, $delimiter = ':')
+
+## Minor
+
+1. Proccessing class
+See doc in README for pre and post process
+
+1. Error handler
+See doc in README for error handling
+
+1. IRoutePatternSetter::default($alias, $defaultValue)
+Set default value for the binding of a route
+
+1. IRoutePatternSetter::as($name)
+Give a name to a route. Must be unique by route.
+
+1. Route resolveur. 
+New function that give a uril from a route name and optionnal binding values.
+
+1. AppConttroller::to($routeName, array $args = [])
+Redirect to a specific route.
+
+1. FileResponse class
+New class for return a file in donwloading. __construt($fileContent, $fileName, $mime)
+
+
