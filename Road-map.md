@@ -35,4 +35,4 @@ New class for returning a file in donwloading. __construt($fileContent, $fileNam
 1. Services builder:
 to deleguate the service creation currently in Application.
 
-
+1. Catch the warning of RouteFinder
