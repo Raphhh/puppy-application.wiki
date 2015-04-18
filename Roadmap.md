@@ -13,24 +13,6 @@
 Give a name to a route. Must be unique by route. So we need the Route instead of the RoutePattern un the Adapter.
 This interface should also change of name => IRouteSetter.
 
-
-## Minor
-
-1. Proccessing class:
-See doc in README for pre and post process
-
-1. Error handler:
-See doc in README for error handling
-
-1. IRoutePatternSetter::namespace($namespace):
-Prepend a directory to the uri of the RoutePattern.
-
-1. IRoutePatternSetter::group(array $routePatternSetters):
-return a new object Group that impements IRoutePatternSetter and is just a composite. 
-
-1. IRoutePatternSetter::default($alias, $defaultValue):
-Set default value for the binding of a route.
-
 1. RouteResolver / UrlGenerator:
 New class/function that gives an uri from a route name and optionnal binding values. + encodeUrl?
 Need the route name.
@@ -38,6 +20,11 @@ Need the route name.
 1. AppController::to($routeName, array $flashes = [], array $headers = []):
 Redirect to a specific route.
 Need the RouteResolver.
+
+## Minor
+
+1. Error handler:
+See doc in README for error handling
 
 1. FileResponse class:
 New class for returning a file in donwloading. __construt($fileContent, $fileName, $mime)
