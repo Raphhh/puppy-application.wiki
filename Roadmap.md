@@ -11,7 +11,7 @@
 
 1. rename initModules and addModule ot registerModules and registerModule.
 
-### cache as service
+### Cache as service
 
 1. refactor ModuleFactory and set the cache in a service out of the class.
 
