@@ -3,13 +3,19 @@
 
 ## Major
 
-1. Add IRoutePatternSetter::default($alias, $defaultValue): so we can use $alias as a optionnal pattern with a default value.
+### Optional bindings
+
+1. Add IRoutePatternSetter::default($alias, $defaultValue): so we can use $alias as a optional pattern with a default value.
 
 1. Change the signature of IRoutePatternSetter::binding($alias, $pattern, $defaultValue = null, $delimiter = ':')
 
 1. rename initModules and addModule ot registerModules and registerModule.
 
+### cache as service
+
 1. refactor ModuleFactory and set the cache in a service out of the class.
+
+### Route name
 
 1. IRoutePatternSetter::as($name):
 Give a name to a route. Must be unique by route. So we need the Route instead of the RoutePattern un the Adapter.
