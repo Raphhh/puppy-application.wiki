@@ -3,6 +3,8 @@
 
 ## Major
 
+1. Add IRoutePatternSetter::default($alias, $defaultValue): so we can use $alias as a optionnal pattern with a default value.
+
 1. Change the signature of IRoutePatternSetter::binding($alias, $pattern, $defaultValue = null, $delimiter = ':')
 
 1. rename initModules and addModule ot registerModules and registerModule.
